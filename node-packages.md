@@ -1,4 +1,4 @@
-web applications base modules:  
+web applications base modules:
 - express  
 - express-session
 - winston
@@ -10,8 +10,8 @@ web applications base modules:
 - sql
 
 
-debugging:  
+debugging:
 - node-inspector
 
-development:  
+development:
 - supervisor
