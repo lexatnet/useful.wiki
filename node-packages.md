@@ -7,3 +7,7 @@
 - bcrypt
 - swig
 - sql
+
+
+debugging
+- node-inspector
