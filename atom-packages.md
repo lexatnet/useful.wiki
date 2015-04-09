@@ -1,6 +1,5 @@
 полезные пакеты 
 
-- tabs-to-spaces
 - auto-indent
 - autocomplete-snippets
 - format-sql
@@ -11,3 +10,4 @@
 - minimap
 - minimap-highlight-selected
 - node-resolver
+- tabs-to-spaces
