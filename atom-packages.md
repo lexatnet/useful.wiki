@@ -1,0 +1,13 @@
+полезные пакеты 
+
+- tabs-to-spaces
+- auto-indent
+- autocomplete-snippets
+- format-sql
+- highlight-selected
+- javascript-snippets
+- autocomplete-plus
+- language-html-swig
+- minimap
+- minimap-highlight-selected
+- node-resolver
