@@ -1,3 +1,3 @@
 Welcome to the useful wiki!
 
-[node](node)
+[node](https://github.com/lexatnet/useful/wiki/node)
