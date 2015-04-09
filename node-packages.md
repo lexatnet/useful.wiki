@@ -1,0 +1,9 @@
+- express  
+- express-session
+- winston
+- async
+- pg
+- postgator
+- bcrypt
+- swig
+- sql
