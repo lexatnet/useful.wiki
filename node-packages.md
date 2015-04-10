@@ -8,6 +8,10 @@ web applications base modules:
 - bcrypt
 - swig
 - sql
+- extend
+- http-status-codes
+- i18n
+- multer
 
 
 debugging:
