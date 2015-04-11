@@ -12,7 +12,7 @@ web applications base modules:
 - http-status-codes 
 - i18n (internationalization library for node.js)
 - multer ( multipart/form-data processing )
-- validator ()
+- validator ( extendable string validation helpers )
 - csurf / csrf 
 - http-errors (generate http errors)
 - express-flash / connect-flash (session messages)
