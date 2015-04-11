@@ -13,7 +13,8 @@ web applications base modules:
 - i18n
 - multer
 - validator
-
+- csurf / csrf
+- http-errors
 
 debugging:
 - node-inspector
