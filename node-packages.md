@@ -4,21 +4,21 @@ web applications base modules:
 - winston ( advanced logger)
 - async ( code organize library)
 - pg ( postgres sql library for node.js )
-- postgator (sql migration manager)
+- postgator ( sql migration manager )
 - bcrypt ( crypto library for node.js)
 - swig ( template engine )
-- sql (query builder)
+- sql ( query builder )
 - extend ( jQuery extend util port for node.js )
-- http-status-codes 
-- i18n (internationalization library for node.js)
+- http-status-codes ( http statuses )
+- i18n ( internationalization library for node.js )
 - multer ( multipart/form-data processing )
 - validator ( extendable string validation helpers )
 - csurf / csrf 
-- http-errors (generate http errors)
-- express-flash / connect-flash (session messages)
+- http-errors ( generate http errors )
+- express-flash / connect-flash ( session messages )
 
 debugging:
-- node-inspector ( debugging tools for node.js)
+- node-inspector ( debugging tools for node.js )
 
 development:
 - supervisor ( automation restart node.js )
