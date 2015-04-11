@@ -12,6 +12,7 @@ web applications base modules:
 - http-status-codes
 - i18n
 - multer
+- validator
 
 
 debugging:
