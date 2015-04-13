@@ -11,3 +11,4 @@
 - minimap-highlight-selected
 - node-resolver
 - tabs-to-spaces
+- jsformat
