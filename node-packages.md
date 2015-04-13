@@ -8,6 +8,9 @@ framework for building web applications
 #### links
 [link to npm](https://www.npmjs.com/package/express)  
 
+***
+
+
 
 ### express-session 
 #### short description
@@ -15,35 +18,52 @@ session support for express
 #### links
 [link to npm](https://www.npmjs.com/package/express-session)
 
+***
 
-###winston ( advanced logger) 
+### winston 
+#### short description
+advanced logger
 ####links
 [link to npm](https://www.npmjs.com/package/winston)  
 
-###async ( code organize library) 
-####links
-[link to npm](https://www.npmjs.com/package/async)  
+***
 
-###pg ( postgres sql library for node.js ) 
+### async 
+#### short description
+code organize library 
+#### links
+[link to npm](https://www.npmjs.com/package/async)  
+ 
+***
+
+### pg 
+#### short description
+postgres sql library for node.js
 ####links
 [link to npm](https://www.npmjs.com/package/pg)  
 
-###postgator ( sql migration manager ) 
-####links
+***
+
+### postgator 
+#### short description
+sql migration manager 
+#### links
 [link to npm](https://www.npmjs.com/package/postgator)  
 
-###bcrypt 
-( crypto library for node.js) 
+### bcrypt 
+#### short description
+crypto library for node.js
 ####links
 [link to npm](https://www.npmjs.com/package/bcrypt)  
 
-###swig 
-( template engine ) 
-####links
+### swig 
+#### short description
+template engine
+#### links
 [link to npm] (https://www.npmjs.com/package/swig)  
 [doc](http://paularmstrong.github.io/swig/docs/)  
 
-###sql 
+### sql 
 ( query builder ) 
 #### links
 [link to npm](https://www.npmjs.com/package/sql)  
@@ -54,40 +74,91 @@ session support for express
 [link to npm](https://www.npmjs.com/package/extend)  
 
 ### http-status-codes 
-( http statuses ) 
+#### short description
+http statuses
 #### links
 [link to npm](https://www.npmjs.com/package/http-status-codes)  
 
 ### i18n 
-( internationalization library for node.js ) 
+#### short description
+internationalization library for node.js
 #### links
 [link to npm](https://www.npmjs.com/package/i18n)  
 
-- multer ( multipart/form-data processing ) 
-  - links
-    - [link to npm](https://www.npmjs.com/package/multer)
-- validator ( extendable string validation helpers ) 
-  - links
-    - [link to npm](https://www.npmjs.com/package/validator)
+###multer 
+#### short description
+multipart/form-data processing
+#### links
+[link to npm](https://www.npmjs.com/package/multer)
 
-utils:
-- uid-safe (Create cryptographically secure UIDs safe for both cookie and URL usage.)
-- http-errors ( generate http errors )
+*** 
 
-optional (common realize by self): 
-- csurf [link to npm](https://www.npmjs.com/package/)   
-- csrf [link to npm](https://www.npmjs.com/package/)   
-- express-flash [link to npm](https://www.npmjs.com/package/) 
-- connect-flash ( session messages ) [link to npm](https://www.npmjs.com/package/) 
+### validator 
+#### short description
+extendable string validation helpers
+#### links
+[link to npm](https://www.npmjs.com/package/validator)
 
-## debugging:
-###node-inspector 
-( debugging tools for node.js ) 
-####links
+## utils
+### uid-safe 
+#### short description
+Create cryptographically secure UIDs safe for both cookie and URL usage.
+#### links
+[link to npm](https://www.npmjs.com/package/uid-safe) 
+
+***
+
+###http-errors 
+#### short description 
+generate http errors
+#### links
+[link to npm](https://www.npmjs.com/package/http-errors)   
+
+***
+
+## optional 
+(common realize by self)
+
+### csurf 
+#### short description
+#### links
+[link to npm](https://www.npmjs.com/package/)   
+
+### csrf 
+#### short description
+#### links
+[link to npm](https://www.npmjs.com/package/)   
+ 
+***
+
+### express-flash 
+#### links
+[link to npm](https://www.npmjs.com/package/) 
+
+***
+
+### connect-flash 
+#### short description
+session messages
+#### links
+[link to npm](https://www.npmjs.com/package/) 
+
+***
+
+## debugging
+
+### node-inspector 
+#### short description
+debugging tools for node.js
+#### links
 [link to npm](https://www.npmjs.com/package/node-inspector) 
 
+*** 
+
 ## development:
+
 ### supervisor 
-( automation restart node.js ) 
+#### short description
+automation restart node.js
 ####links
 [link to npm](https://www.npmjs.com/package/supervisor) 
