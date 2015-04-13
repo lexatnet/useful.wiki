@@ -1,3 +1,4 @@
 - [Полезный скринкаст (хорошо все объесняется)](https://learn.javascript.ru/nodejs-screencast)
 - [Тоже не лишним будет прочитать](http://www.nodebeginner.ru/#finding-a-place-for-our-server-module)  
-- [Express file upload with multer](http://lollyrock.com/articles/express4-file-upload/)  
+- [Express file upload with multer](http://lollyrock.com/articles/express4-file-upload/)
+- [jQuery AJAX Form Submit Example](http://hayageek.com/jquery-ajax-form-submit/)  
