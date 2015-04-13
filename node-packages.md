@@ -16,6 +16,7 @@ web applications base modules:
 - csurf / csrf 
 - http-errors ( generate http errors )
 - express-flash / connect-flash ( session messages )
+- uid-safe (Create cryptographically secure UIDs safe for both cookie and URL usage.)
 
 debugging:
 - node-inspector ( debugging tools for node.js )
