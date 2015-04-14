@@ -12,3 +12,4 @@
 - node-resolver
 - tabs-to-spaces
 - jsformat
+- autocomplete-css
