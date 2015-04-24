@@ -100,6 +100,16 @@ extendable string validation helpers
 #### links
 [link to npm](https://www.npmjs.com/package/validator)
 
+***
+
+### fs-extra 
+#### short description
+This module adds a few extra file system methods that aren't included in the native fs module. It is a drop in replacement for fs.
+#### links
+[link to npm](https://www.npmjs.com/package/fs-extra)
+
+***
+
 ## utils
 ### uid-safe 
 #### short description
