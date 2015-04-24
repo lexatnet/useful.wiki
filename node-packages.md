@@ -128,13 +128,13 @@ generate http errors
 ### csrf 
 #### short description
 #### links
-[link to npm](https://www.npmjs.com/package/)   
+[link to npm](https://www.npmjs.com/package/csrf)   
  
 ***
 
 ### express-flash 
 #### links
-[link to npm](https://www.npmjs.com/package/) 
+[link to npm](https://www.npmjs.com/package/express-flash) 
 
 ***
 
@@ -142,7 +142,14 @@ generate http errors
 #### short description
 session messages
 #### links
-[link to npm](https://www.npmjs.com/package/) 
+[link to npm](https://www.npmjs.com/package/connect-flash) 
+
+### lwip
+#### short description
+light weight image processing lib
+#### links
+[link to npm](https://www.npmjs.com/package/lwip) 
+
 
 ***
 
