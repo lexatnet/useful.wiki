@@ -152,7 +152,13 @@ light weight image processing lib
 #### links
 [link to npm](https://www.npmjs.com/package/lwip) 
 
+***
 
+### fluent-ffmpeg
+#### short description
+This library abstracts the complex command-line usage of ffmpeg into a fluent, easy to use node.js module. In order to be able to use this module, make sure you have ffmpeg installed on your system (including all necessary encoding libraries like libmp3lame or libx264).
+#### links
+[link to npm](https://www.npmjs.com/package/fluent-ffmpeg) 
 ***
 
 ## debugging
