@@ -108,6 +108,13 @@ This module adds a few extra file system methods that aren't included in the nat
 #### links
 [link to npm](https://www.npmjs.com/package/fs-extra)
 
+### moment 
+#### short description
+A lightweight JavaScript date library for parsing, validating, manipulating, and formatting dates.
+#### links
+[link to npm](https://www.npmjs.com/package/moment)
+[docs](http://momentjs.com/docs/)
+
 ***
 
 ## utils
