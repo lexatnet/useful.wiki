@@ -6,6 +6,7 @@
 - highlight-selected
 - javascript-snippets
 - autocomplete-plus
+- atom-ternjs
 - language-html-swig
 - minimap
 - minimap-highlight-selected
