@@ -65,3 +65,18 @@ Now you should be able to cd into the directory and start using it as if it was 
 ```
 fusermount -u ~/yourmountdirectory
 ```
+
+***
+
+# create ssh tunnel for debugging (remote xdebug)
+```
+ssh -vv -R [<to host>]<to port>:<from host>:<from port> <ssh details>
+```
+
+-R [bind_address:]port:host:hostport  
+Specifies that the given port on the remote (server) host is to be forwarded to the given host and port on the local side. This works by allocating a socket to listen to port on the remote side, and whenever a connection is made to this port, the connection is forwarded over the secure channel, and a connection is made to host port hostport from the local machine.
+
+example : 
+```
+ssh -vv -R 9000:localhost:9000 somehost
+```
