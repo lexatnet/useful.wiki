@@ -32,3 +32,36 @@ cat ~/.ssh/rsa-key.pub | ssh <ssh details> "cat >> ~/.ssh/authorized_keys"
 ```
 virt-install --name template --ram 2048 --disk path=/mnt/space/kvm/images/template.img,size=30 --vcpus 2 --os-type linux --os-variant ubuntutrusty --network bridge=br0 --graphics none --console pty,target_type=serial --location '/home/lex/tmp/ubuntu-14.04-server-amd64.iso' --extra-args 'console=ttyS0,115200n8 serial'
 ```
+
+***
+
+# Mount a remote SSH folder in Ubuntu (cmd and GUI)
+
+Connecting to a server across the internet is much more secure using SSH. There is a way that you can mount a folder on a remove server using the SSHFS service (based on the SSH File Transfer Protocol).
+
+Open terminal and follow these steps:
+
+- Install sshfs  
+```
+sudo apt-get install sshfs
+```
+- Add yourself to the fuse group  
+```
+sudo adduser yourname fuse
+```
+- Log out and in again  
+- Create a directory to mount the remote folder in (eg. in your home directory or in /media…)  
+```
+mkdir ~/yourmountdirectory
+```
+- Mount the remote server  
+```
+sshfs username@host:/remotepath ~/yourmountdirectory
+```
+You'll be prompted to save the server key and for your remote password.  
+Now you should be able to cd into the directory and start using it as if it was local.  
+
+- To unmount sshfs enter this command  
+```
+fusermount -u ~/yourmountdirectory
+```
