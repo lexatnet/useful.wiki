@@ -49,7 +49,7 @@ postgres sql library for node.js
 #### short description
 sql migration manager 
 #### links
-[link to npm](https://www.npmjs.com/package/postrgator)  
+[link to npm](https://www.npmjs.com/package/postgrator)  
 
 ### bcrypt 
 #### short description
