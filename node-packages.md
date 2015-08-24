@@ -45,11 +45,11 @@ postgres sql library for node.js
 
 ***
 
-### postgator 
+### postgrator 
 #### short description
 sql migration manager 
 #### links
-[link to npm](https://www.npmjs.com/package/postgator)  
+[link to npm](https://www.npmjs.com/package/postrgator)  
 
 ### bcrypt 
 #### short description
