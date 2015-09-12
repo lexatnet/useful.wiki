@@ -14,3 +14,4 @@
 - tabs-to-spaces
 - jsformat
 - autocomplete-css
+- docblockr
