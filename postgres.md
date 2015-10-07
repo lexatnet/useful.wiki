@@ -1,0 +1,1 @@
+[hierachical data](http://bender.io/2013/09/22/returning-hierarchical-data-in-a-single-sql-query/)
