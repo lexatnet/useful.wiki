@@ -5,3 +5,4 @@
 - [Node JS  best practices.](http://justbuildsomething.com/node-js-best-practices/#2)
 - [Using Angular.js with Require.js](http://beletsky.net/2013/11/using-angular-dot-js-with-require-dot-js.html)
 - [AngularJS + RequireJS](https://www.startersquad.com/blog/angularjs-requirejs/)
+- [MEAN STACK](http://learn.mean.io/#mean-stack)
