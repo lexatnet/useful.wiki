@@ -3,3 +3,4 @@
 - [Express file upload with multer](http://lollyrock.com/articles/express4-file-upload/)
 - [jQuery AJAX Form Submit Example](http://hayageek.com/jquery-ajax-form-submit/)  
 - [Node JS  best practices.](http://justbuildsomething.com/node-js-best-practices/#2)
+[Using Angular.js with Require.js](http://beletsky.net/2013/11/using-angular-dot-js-with-require-dot-js.html)
