@@ -15,3 +15,14 @@
 - jsformat
 - autocomplete-css
 - docblockr
+- js-hyperclick
+- hyperclick-php
+- hiperclick
+- symbols-tree-view
+- aligner (+ css, php, scss)
+- autocomplete-ctags (c tags needed)
+- linter
+- svn
+- tabs-to-spaces
+- atom-beautify
+- last-cursor-position
