@@ -8,3 +8,4 @@
 - [MEAN STACK](http://learn.mean.io/#mean-stack)
 - [Angular Style Guide](https://github.com/johnpapa/angular-styleguide)
 - [Techniques for authentication in AngularJS applications](https://medium.com/opinionated-angularjs/techniques-for-authentication-in-angularjs-applications-7bbf0346acec#.jlm8c44w1)
+- [Использование истории команд.](http://jorge.fbarr.net/2011/03/24/making-your-bash-history-more-efficient/)
