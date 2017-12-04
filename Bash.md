@@ -1,7 +1,7 @@
 Straight Bash Space Separated
 
 Usage   ./myscript.sh -e conf -s /etc -l /usr/lib /etc/hosts 
-
+```
 #!/bin/bash
 
 POSITIONAL=()
@@ -46,3 +46,4 @@ if [[ -n $1 ]]; then
     echo "Last line of file specified as non-opt/last argument:"
     tail -1 "$1"
 fi
+```
