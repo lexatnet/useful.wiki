@@ -1,4 +1,4 @@
-Straight Bash Space Separated
+##Straight Bash Space Separated
 
 Usage   ./myscript.sh -e conf -s /etc -l /usr/lib /etc/hosts 
 ```
@@ -47,3 +47,45 @@ if [[ -n $1 ]]; then
     tail -1 "$1"
 fi
 ```
+
+##Straight Bash Equals Separated
+
+Usage ./myscript.sh -e=conf -s=/etc -l=/usr/lib /etc/hosts
+
+```
+#!/bin/bash
+
+for i in "$@"
+do
+case $i in
+    -e=*|--extension=*)
+    EXTENSION="${i#*=}"
+    shift # past argument=value
+    ;;
+    -s=*|--searchpath=*)
+    SEARCHPATH="${i#*=}"
+    shift # past argument=value
+    ;;
+    -l=*|--lib=*)
+    LIBPATH="${i#*=}"
+    shift # past argument=value
+    ;;
+    --default)
+    DEFAULT=YES
+    shift # past argument with no value
+    ;;
+    *)
+          # unknown option
+    ;;
+esac
+done
+echo "FILE EXTENSION  = ${EXTENSION}"
+echo "SEARCH PATH     = ${SEARCHPATH}"
+echo "LIBRARY PATH    = ${LIBPATH}"
+echo "Number files in SEARCH PATH with EXTENSION:" $(ls -1 "${SEARCHPATH}"/*."${EXTENSION}" | wc -l)
+if [[ -n $1 ]]; then
+    echo "Last line of file specified as non-opt/last argument:"
+    tail -1 $1
+fi
+```
+To better understand ${i#*=} search for "Substring Removal" in this guide. It is functionally equivalent to `sed 's/[^=]*=//' <<< "$i"` which calls a needless subprocess or `echo "$i" | sed 's/[^=]*=//'` which calls two needless subprocesses.
