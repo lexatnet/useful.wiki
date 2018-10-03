@@ -1,5 +1,4 @@
-
-#generate new ssh key no passphrase
+# generate new ssh key no passphrase
 ```
 ssh-keygen -b 2048 -t rsa -N "" -C "comment" -f "filename"
 ```
@@ -21,7 +20,7 @@ Specifies the filename of the key file.
 ***
 
 
-#copy public key on server
+# copy public key on server
 ```
 cat ~/.ssh/rsa-key.pub | ssh <ssh details> "cat >> ~/.ssh/authorized_keys"
 ```
@@ -79,4 +78,27 @@ Specifies that the given port on the remote (server) host is to be forwarded to 
 example : 
 ```
 ssh -vv -R 9000:localhost:9000 somehost
+```
+
+***
+
+# split file into chunks and join them together
+```
+split --bytes=1M <path to file> <path prefix to chunks>
+```
+If you are splitting a Text file and want to split it by lines you can do this:
+```
+split -l 1000 <path to file> <path prefix to chunks>
+```
+example:
+```
+split --bytes=1M /path/to/image/image.jpg /path/to/image/prefixForNewImagePieces
+```
+
+```
+cat <path prefix to chunks> > <name of restored file>
+```
+example:
+```
+cat prefixFiles* > newimage.jpg
 ```
